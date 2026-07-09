@@ -2,4 +2,25 @@
 title: "About"
 ---
 
-About this site
+# Hi, I'm Nils! 👋
+
+![](img/profile.png)
+
+I'm a **Data Analyst** at [watson.ch](https://www.watson.ch/) with a strong passion for transforming data into actionable insights.
+
+I hold a Bachelor in Data Science from the [Zurich University of Applied Sciences](https://www.zhaw.ch/de/engineering) and am currently pursuing my Master's in Information and Data Science at the [Lucerne University of Applied Sciences and Arts](https://www.hslu.ch/de-ch/). My background, combining a practical apprenticeship with academic studies, has given me a strong entrepreneurial mindset and a business-oriented approach to data challenges.
+
+## 🏆 Achievements & Education
+
+- **Master in Information and Data Science** - Lucerne University of Applied Sciences and Arts (Expected 2027)
+- **Bachelor in Data Science** - Zurich University of Applied Sciences (2025)
+
+## 📬 Get in Touch
+
+I am always open to discussing data, technology or exciting projects. You can reach me here:
+
+<p>
+  <a href="https://www.linkedin.com/in/nils-rechberger-b6b894226/"><img src="https://img.shields.io/badge/LinkedIn-00C6FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:nils.rechberger@watson.com"><img src="https://img.shields.io/badge/Email-F40F97?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
